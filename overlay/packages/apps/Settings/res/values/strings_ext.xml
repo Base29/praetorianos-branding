@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Short labels: GrapheneOS proxy/server → PraetorianOS -->
+    <string name="supl_enabled_grapheneos_proxy" translatable="false">
+        PraetorianOS proxy
+    </string>
+
+    <string name="remote_provisioning_enabled_grapheneos_proxy" translatable="false">
+        PraetorianOS proxy
+    </string>
+
+    <string name="psds_enabled_grapheneos_server" translatable="false">
+        PraetorianOS server
+    </string>
+
+    <string name="conn_checks_grapheneos_server" translatable="false">
+        PraetorianOS server
+    </string>
+
+    <string name="widevine_provisioning_enabled_grapheneos_proxy" translatable="false">
+        PraetorianOS proxy
+    </string>
+
+    <string name="network_location_enabled_grapheneos_proxy" translatable="false">
+        PraetorianOS proxy
+    </string>
+
+    <string name="geocoder_enabled_grapheneos_proxy" translatable="false">
+        PraetorianOS proxy
+    </string>
+
+    <!-- Duress password text – replace GrapheneOS mention -->
+    <string name="duress_password_summary">
+        Submitting the duress password will immediately make the storage contents
+        permanently inaccessible, delete all eSIMs and then power off the device.
+        PraetorianOS will remain installed.
+    </string>
+
+    <!-- Long Play Integrity explanation – rebrand references -->
+    <string name="app_play_integrity_top_intro">
+        The Play Integrity API allows services to verify properties of a device through
+        their app. Most services check for the device or strong integrity level which
+        requires having the unmodified stock OS on a device licensing Google Mobile
+        Services. Not every app using it will ban using PraetorianOS. PraetorianOS
+        passes the basic integrity level and the miscellaneous checks for licensing,
+        Play Protect, etc. work fine. We recommend leaving feedback for apps using it
+        to ban PraetorianOS asking them to stop banning using a much more secure OS.
+        Apps can use the standard Android hardware attestation API to verify the
+        hardware, OS and app with PraetorianOS.
+    </string>
+
+</resources>
